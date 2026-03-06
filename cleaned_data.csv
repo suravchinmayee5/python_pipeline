@@ -1,0 +1,86 @@
+product_id,product_name,price,stock_quantity,stock_status,total_inventory_value
+1,Laptop,500.0,25,Medium,12500.0
+2,Smartphone,299.5,50,Medium,14975.0
+4,Headphones,29.99,100,High,2999.0
+5,Tablet,199.0,30,Medium,5970.0
+6,Smart Watch,249.95,20,Medium,4999.0
+7,Usb Cable,9.99,200,High,1998.0
+8,Mouse,15.5,75,High,1162.5
+9,Keyboard,45.0,60,High,2700.0
+11,Monitor,199.99,40,Medium,7999.6
+12,Printer,89.99,25,Medium,2249.75
+13,Speaker,59.95,80,High,4796.0
+14,Router,79.99,45,Medium,3599.5499999999997
+15,Hard Drive,-120.0,35,Medium,-4200.0
+16,Ssd Drive,89.5,50,Medium,4475.0
+17,Webcam,39.99,90,High,3599.1000000000004
+18,Microphone,69.94,30,Medium,2098.2
+20,Charger,19.99,150,High,2998.4999999999995
+21,Laptop Stand,25.0,70,High,1750.0
+22,Mouse Pad,5.99,200,High,1198.0
+23,Hdmi Cable,12.99,100,High,1299.0
+24,Earphones,14.95,120,High,1794.0
+25,Power Bank,29.99,60,High,1799.3999999999999
+27,Bluetooth Speaker,49.99,55,High,2749.4500000000003
+28,Smart Tv,399.0,15,Low,5985.0
+29,Game Controller,59.99,40,Medium,2399.6
+30,Vr Headset,299.99,10,Low,2999.9
+31,Camera,499.0,20,Medium,9980.0
+32,Tripod,29.95,50,Medium,1497.5
+33,Memory Card,19.99,80,High,1599.1999999999998
+34,Card Reader,9.5,100,High,950.0
+36,External Battery,39.99,60,High,2399.4
+37,Usb Hub,14.99,90,High,1349.1
+38,Docking Station,99.99,25,Medium,2499.75
+39,Projector,299.0,15,Low,4485.0
+40,Screen Protector,7.99,150,High,1198.5
+41,Phone Case,12.99,200,High,2598.0
+43,Laptop Bag,29.99,70,High,2099.2999999999997
+44,Wireless Mouse,19.95,80,High,1596.0
+45,Gaming Keyboard,79.99,30,Medium,2399.7
+46,Monitor Stand,24.99,50,Medium,1249.5
+47,Usb Flash Drive,15.0,100,High,1500.0
+49,Smart Bulb,19.99,60,High,1199.3999999999999
+50,Smart Plug,14.99,80,High,1199.2
+51,Wifi Extender,39.99,40,Medium,1599.6000000000001
+52,Network Switch,49.5,30,Medium,1485.0
+53,Tablet Case,17.99,90,High,1619.1
+54,Stylus Pen,29.99,70,High,2099.2999999999997
+56,Portable Speaker,34.99,50,Medium,1749.5
+57,Fitness Tracker,79.99,40,Medium,3199.6
+58,Drone,199.0,10,Low,1990.0
+59,Action Camera,149.99,20,Medium,2999.8
+60,Car Charger,12.99,100,High,1299.0
+62,Wireless Charger,24.99,80,High,1999.1999999999998
+63,Laptop Cooler,19.99,60,High,1199.3999999999999
+64,Gaming Mouse,39.99,50,Medium,1999.5
+65,Hd Webcam,49.99,40,Medium,1999.6000000000001
+66,Bluetooth Earbuds,59.95,70,High,4196.5
+68,Smart Doorbell,99.99,25,Medium,2499.75
+69,Security Camera,79.99,35,Medium,2799.6499999999996
+70,Smart Thermostat,129.99,15,Low,1949.8500000000001
+71,Power Strip,19.99,90,High,1799.1
+72,Usb Adapter,9.99,120,High,1198.8
+74,Wireless Keyboard,49.99,50,Medium,2499.5
+75,Portable Monitor,149.99,30,Medium,4499.700000000001
+76,Gaming Headset,69.99,40,Medium,2799.6
+77,Sd Card,14.99,100,High,1499.0
+78,Mouse Bungee,12.99,80,High,1039.2
+80,Smart Light Strip,29.99,60,High,1799.3999999999999
+81,Usb-C Cable,11.99,0,Low,0.0
+82,Laptop Sleeve,19.99,70,High,1399.3
+83,Webcam Cover,4.99,200,High,998.0
+84,Hdmi Switch,24.99,50,Medium,1249.5
+86,Portable Projector,199.99,20,Medium,3999.8
+87,Smart Lock,99.99,30,Medium,2999.7
+88,Wireless Router,89.99,40,Medium,3599.6
+89,Usb Microphone,59.99,35,Medium,2099.65
+90,External Ssd,119.99,25,Medium,2999.75
+92,Tablet Stand,14.99,80,High,1199.2
+93,Gaming Chair,199.99,10,Low,1999.9
+94,Power Adapter,19.99,90,High,1799.1
+95,Bluetooth Adapter,9.99,100,High,999.0
+97,Smart Speaker,49.99,50,Medium,2499.5
+98,Monitor Arm,39.99,40,Medium,1599.6000000000001
+99,Camera Lens,99.99,20,Medium,1999.8
+100,Usb Fan,15.0,0,Low,0.0
